@@ -1,0 +1,76 @@
+{
+  "A": {
+    "saved": 1582,
+    "no_hand": 104
+  },
+  "B": {
+    "saved": 1662
+  },
+  "C": {
+    "no_hand": 140,
+    "saved": 1543,
+    "multiple_hands": 3
+  },
+  "D": {
+    "saved": 1650
+  },
+  "E": {
+    "saved": 1670
+  },
+  "F": {
+    "saved": 1647
+  },
+  "G": {
+    "saved": 1650
+  },
+  "I": {
+    "saved": 1650
+  },
+  "L": {
+    "saved": 1650
+  },
+  "M": {
+    "saved": 1648,
+    "no_hand": 2
+  },
+  "N": {
+    "saved": 1632,
+    "multiple_hands": 12,
+    "no_hand": 6
+  },
+  "O": {
+    "saved": 1489,
+    "no_hand": 161
+  },
+  "P": {
+    "saved": 1641,
+    "no_hand": 9
+  },
+  "Q": {
+    "saved": 1649,
+    "multiple_hands": 1
+  },
+  "R": {
+    "saved": 1648,
+    "multiple_hands": 2
+  },
+  "S": {
+    "saved": 1648,
+    "multiple_hands": 2
+  },
+  "T": {
+    "saved": 1614
+  },
+  "U": {
+    "saved": 1650
+  },
+  "V": {
+    "saved": 1650
+  },
+  "W": {
+    "saved": 1649
+  },
+  "Y": {
+    "saved": 1650
+  }
+}

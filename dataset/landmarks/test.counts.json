@@ -1,0 +1,70 @@
+{
+  "A": {
+    "saved": 539,
+    "no_hand": 40
+  },
+  "B": {
+    "saved": 562
+  },
+  "C": {
+    "no_hand": 55,
+    "saved": 527,
+    "multiple_hands": 1
+  },
+  "D": {
+    "saved": 550
+  },
+  "E": {
+    "saved": 574
+  },
+  "F": {
+    "saved": 450
+  },
+  "G": {
+    "saved": 550
+  },
+  "I": {
+    "saved": 550
+  },
+  "L": {
+    "saved": 550
+  },
+  "M": {
+    "saved": 550
+  },
+  "N": {
+    "saved": 546,
+    "multiple_hands": 4
+  },
+  "O": {
+    "saved": 499,
+    "no_hand": 51
+  },
+  "P": {
+    "saved": 550
+  },
+  "Q": {
+    "saved": 550
+  },
+  "R": {
+    "saved": 550
+  },
+  "S": {
+    "saved": 550
+  },
+  "T": {
+    "saved": 550
+  },
+  "U": {
+    "saved": 550
+  },
+  "V": {
+    "saved": 550
+  },
+  "W": {
+    "saved": 550
+  },
+  "Y": {
+    "saved": 550
+  }
+}
